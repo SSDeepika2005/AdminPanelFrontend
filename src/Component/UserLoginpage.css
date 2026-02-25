@@ -1,0 +1,31 @@
+.divider:after,
+.divider:before {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #eee;
+}
+/* Targets MDBInput input fields */
+input.mdb-input {
+  height: 40px;       /* adjust to desired height */
+  padding: 8px 12px;  /* controls spacing inside input */
+  font-size: 14px;    /* smaller text */
+}
+
+/* Optional: reduce wrapper margin */
+div.mdb-input-wrapper {
+  margin-bottom: 10px; 
+}
+.logincss{
+
+    padding-top: 70px;
+}
+.logintext{
+    padding-left: 50px;
+    padding-bottom: 15px;
+    color: blue;
+   
+}
+.txt{
+    padding-top: 15px;
+}
